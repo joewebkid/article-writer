@@ -1,0 +1,4 @@
+interface:
+  display_name: "Редактор статей"
+  short_description: "Статьи с фактчекингом, SEO и Humanizer"
+  default_prompt: "Используй $article-writer, чтобы написать статью для блога на основе проверенных источников."
