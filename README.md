@@ -1,9 +1,15 @@
-# article-writer
+**English** | [Русский](README.ru.md)
 
-Исследование темы, подготовка и редактура статей. Для дополнительной вычитки можно установить [Humanizer](https://github.com/blader/humanizer).
+# Article Writer
 
-## Установка
+Research a topic, check sources and draft or revise articles in the author’s voice. For an extra editing pass, you can install [Humanizer](https://github.com/blader/humanizer).
 
-Скопируйте папку репозитория в `~/.codex/skills/article-writer`, сохранив структуру файлов. В новой сессии Codex вызовите `$article-writer` и опишите задачу.
+## Installation
 
-[Инструкции навыка](SKILL.md)
+Copy the repository contents into `~/.codex/skills/article-writer/`, keeping the directory structure intact. Start a new Codex session.
+
+## Example
+
+> `$article-writer` Review my draft and flag claims that need sources.
+
+[Skill instructions (in Russian)](SKILL.md)
