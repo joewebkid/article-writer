@@ -1,4 +1,4 @@
 interface:
-  display_name: "Редактор статей"
-  short_description: "Статьи с фактчекингом, SEO и Humanizer"
-  default_prompt: "Используй $article-writer, чтобы написать статью для блога на основе проверенных источников."
+  display_name: "Article Writer"
+  short_description: "Research and edit English and Russian articles with Humanizer"
+  default_prompt: "Use $article-writer to draft a sourced article in my language and apply the built-in Humanizer review."
