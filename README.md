@@ -4,6 +4,16 @@
 
 Research, draft and edit English and Russian articles in Codex. The skill checks sources, preserves the author's voice and includes a built-in Humanizer review. One installation covers both languages.
 
+## Shared installer
+
+[Choose one installation method](https://github.com/joewebkid/codex-skills). Git, Codex CLI, Node.js 22.16+.
+
+```sh
+npx github:joewebkid/codex-skills install article-writer --en
+```
+
+Write and review English and Russian articles. Humanizer is included.
+
 ## Project-specific voices
 
 Copy the [template](references/author-style-template.md) into your project as `author-style.md`. The skill also checks `articles/author-style.md` and `Статьи/author-style.md`. Include the author, genre and two short approved samples. For multiple writers, link to separate author files from the profile or specify one in the request.
