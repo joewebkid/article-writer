@@ -4,6 +4,14 @@
 
 Research, draft and edit English and Russian articles in Codex. The skill checks sources, preserves the author's voice and includes a built-in Humanizer review. One installation covers both languages.
 
+## Project-specific voices
+
+Copy the [template](references/author-style-template.md) into your project as `author-style.md`. The skill also checks `articles/author-style.md` and `Статьи/author-style.md`. Include the author, genre and two short approved samples. For multiple writers, link to separate author files from the profile or specify one in the request.
+
+> Use $article-writer to lightly edit this column in the project voice. Keep the turn and the last line. Draft only.
+
+Keep private samples out of public repositories. See [two illustrative voices and acceptance checks](references/voice-examples.md).
+
 ## Installation
 
 With Git and Node.js installed, choose one scope. For the current project, run this from its root.
